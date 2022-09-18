@@ -20,7 +20,7 @@ and [@ghuls](https://github.com/zaiste/zaiste.net/issues/7) for broot, git-inter
 | dust      | du-dust   | `du`                                                                | [dust](https://github.com/bootandy/dust)              |  du     |
 | exa       | exa       | `ls`                                                                | [exa](https://github.com/ogham/exa)                   |  exa    |
 | fd        | fd-find   | `find`                                                              | [fd](https://github.com/sharkdp/fd)                   |  fd     |
-| hck       | hck       | `cut` with decompression, column reordering and regex as delimiter | [hck](https://github.com/sstadick/hck)                |  hck    |
+| hck       | hck       | `cut` with decompression, column reordering and regex as delimiter  | [hck](https://github.com/sstadick/hck)                |  hck    |
 | hyperfine | hyperfine | cli benchmarking                                                    | [hyperfine](https://github.com/sharkdp/hyperfine)     |hyperfine|
 | kalk      | kalk_cli  | formula calculator with types and type conversions                  | [kalk](https://github.com/PaddiM8/kalk)               | kalk    |
 | procs     | procs     | `top`                                                               | [procs](https://github.com/dalance/procs)             |  procs  |
@@ -43,12 +43,12 @@ and [@ghuls](https://github.com/zaiste/zaiste.net/issues/7) for broot, git-inter
 | mdBook     | mdBook              | Markdown -> book (other backends: pdf,latex,epub.)| [mdBook](https://github.com/rust-lang-nursery/mdBook) |  mdbook |
 | rmesg      | rmesg               | dmesg Kernel logs                                 | [rmesg](https://github.com/polyverse/rmesg)           |  rmesg  |
 | tin-summer | tin-summer          | rm build artefcats                                | [tin-summer](https://github.com/vmchale/tin-summer)   |  **sn** |
-| haku       | haku                | `make` alternative                                | [haku](https://github.com/VladimirMarkelov/haku)      |  haku   |
 | just       | just                | `make` alternative                                | [just](https://github.com/casey/just)                 |  just   |
 | xsv        | xsv                 | csv swiss army knife                              | [xsv](https://github.com/BurntSushi/xsv)              |  xsv    |
 | unf        | unf                 | replace anti-unix characters                      | [unf](https://github.com/io12/unf)                    |  unf    |
 | navi       | navi                | cheatsheet+launcher cli                           | [navi](https://github.com/denisidoro/navi)            |  navi   |
 | skim       | skim                | fuzzy finder                                      | [skim](https://github.com/lotabout/skim)              |use shims|
+| difftastic | difftastic          | syntax aware structural diff                      | [difftastic](https://github.com/Wilfred/difftastic)   |  difft  |
 
 [gisht](https://github.com/Xion/gisht) - running gists from shell
 [uutils/coreutils](https://github.com/uutils/coreutils) - Crossplatform rewrite for GNU coreutils. However the usage antipatterns of coreutils are not documented.
