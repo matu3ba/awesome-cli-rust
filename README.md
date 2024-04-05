@@ -2,8 +2,8 @@
 
  This list provides an overview of CLI tools, where Rust shines. &#127774;
  It is intended for __non-language__ specific use cases, where either **correctness** *inclusive or* **performance** is essential.
- *todos* and *in progress* may be added below.
- Installation instructions after [searching](https://doc.rust-lang.org/cargo/commands/cargo-search.html) are [here](https://doc.rust-lang.org/cargo/getting-started/installation.html) and [here](https://doc.rust-lang.org/cargo/commands/cargo-install.html).
+ Installation instructions after [searching](https://doc.rust-lang.org/cargo/commands/cargo-search.html) are
+ [here](https://doc.rust-lang.org/cargo/getting-started/installation.html) and [here](https://doc.rust-lang.org/cargo/commands/cargo-install.html).
 
  Feel free to send pull requests.
 
@@ -30,9 +30,9 @@ and [@ghuls](https://github.com/zaiste/zaiste.net/issues/7) for broot, git-inter
 | starship  | starship  | shell customization                                                 | [starship](https://github.com/starship/starship)      |use shims|
 | tokei     | tokei     | LOC counting                                                        | [tokei](https://github.com/XAMPPRocky/tokei)          |  tokei  |
 | watchexec | watchexec | Executes commands in response to file modifications                 | [watchexec](https://github.com/watchexec/watchexec)   |watchexec|
+| yazi      | yazi-fm   | terminal file manager                                               | [yazi](https://github.com/sxyazi/yazi)                |  yazi   |
 | zellij    | zellij    | `tmux` with WASM plugins                                            | [zellij](https://github.com/zellij-org/zellij)        |  zellij |
 | zoxide    | zoxide    | autojumper                                                          | [zoxide](https://github.com/ajeetdsouza/zoxide)       |  z      |
-
 
 ## Frequent usage
 
@@ -49,27 +49,3 @@ and [@ghuls](https://github.com/zaiste/zaiste.net/issues/7) for broot, git-inter
 | navi       | navi                | cheatsheet+launcher cli                           | [navi](https://github.com/denisidoro/navi)            |  navi   |
 | skim       | skim                | fuzzy finder                                      | [skim](https://github.com/lotabout/skim)              |use shims|
 | difftastic | difftastic          | syntax aware structural diff                      | [difftastic](https://github.com/Wilfred/difftastic)   |  difft  |
-
-[gisht](https://github.com/Xion/gisht) - running gists from shell
-[uutils/coreutils](https://github.com/uutils/coreutils) - Crossplatform rewrite for GNU coreutils. However the usage antipatterns of coreutils are not documented.
-
-## in progress/not polished yet
-
-[fselect](https://github.com/jhspetersson/fselect) - `find` with SQL syntax(bad luck: breaks everytime I compile it)
-[LuminS](https://github.com/wchang22/LuminS) - parallized `rsync`,`cp` and `rm` for local files(no preserve ownership, dry-run, symlink and no RAM-awareness)
-[tcount](https://github.com/RRethy/tcount) - once it is provided on crates.io (depends on treesitter grammar status)
-[sad](https://github.com/ms-jpq/sad) - once it is provided on crates.io
-
-## todos*
-
-[Prettifying csv tables](https://github.com/phsym/prettytable-rs)  [LICENSE]
-csv converter framework(best would be type-dependant) to all sorts of tables and back (author of **kalk** will implement the conversion)
-
-### No hard to fulfill correctness inclusive or speed requirement
-
-| Name       | crates.io           | Explanation                                       | Source                                                | Command |
-| ---------- | ------------------- | ------------------------------------------------  | ----------------------------------------------------- | ------- |
-| broot      | broot               | directory navigation                              | [broot](https://github.com/Canop/broot)               | br      |
-| emulsion   | emulsion            | minimalistic image viewer                         | [emulsion](https://github.com/ArturKovacs/emulsion)   | emulsion|
-| hexyl      | hexyl               | `hexdump`                                         | [hexyl](https://github.com/sharkdp/hexyl)             | hexyl   |
-| Git Interactive Rebase Tool      | git-interactive-rebase-tool      | `git rebase -i`| [git-interactive-rebase-tool](https://github.com/MitMaro/git-interactive-rebase-tool)                     | used by git rebase |
