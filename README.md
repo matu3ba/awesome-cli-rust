@@ -15,8 +15,7 @@ and [@ghuls](https://github.com/zaiste/zaiste.net/issues/7) for broot, git-inter
 
 | Name      | crates.io | Explanation                                                         | Source                                                | Command |
 | --------- | --------- | ----------------                                                    | ----------------------------------------------------- | ------- |
-| bat       | bat       | `cat` with syntax support, git modifications                        | [bat](https://github.com/sharkdp/bat)                 |  bat    |
-| bottom    | bottom    | `htop`                                                              | [bottom](https://github.com/ClementTsang/bottom)      |  btm    |
+| octomind  | octomind  | AI development assistant with MCP support, multi-provider          | [octomind](https://github.com/muvon/octomind)          | octomind|
 | dust      | du-dust   | `du`                                                                | [dust](https://github.com/bootandy/dust)              |  du     |
 | exa       | exa       | `ls`                                                                | [exa](https://github.com/ogham/exa)                   |  exa    |
 | fd        | fd-find   | `find`                                                              | [fd](https://github.com/sharkdp/fd)                   |  fd     |
