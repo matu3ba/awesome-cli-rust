@@ -49,3 +49,5 @@ and [@ghuls](https://github.com/zaiste/zaiste.net/issues/7) for broot, git-inter
 | navi       | navi                | cheatsheet+launcher cli                           | [navi](https://github.com/denisidoro/navi)            |  navi   |
 | skim       | skim                | fuzzy finder                                      | [skim](https://github.com/lotabout/skim)              |use shims|
 | difftastic | difftastic          | syntax aware structural diff                      | [difftastic](https://github.com/Wilfred/difftastic)   |  difft  |
+| claude-limit-saver | claude-limit-saver | compress LLM prompts/context locally to save tokens | [claude-limit-saver](https://github.com/aaqilmohamedkt/claude-limit-saver) | clsaver |
+
